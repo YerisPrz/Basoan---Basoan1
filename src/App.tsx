@@ -41,6 +41,8 @@ export default function App() {
   }, []);
 
   useEffect(() => {
+    if (import.meta.env.VITE_STATIC_SITE === 'true') return;
+
     fetch('/api/admin/session')
       .then(async (response) => {
         if (!response.ok) throw new Error('No se pudo comprobar la sesión.');

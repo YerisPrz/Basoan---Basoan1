@@ -29,6 +29,8 @@ export function FrozenCatalogView({ isAdmin, onAdminLogout, onContact }: FrozenC
   }, [isAdmin]);
 
   useEffect(() => {
+    if (import.meta.env.VITE_STATIC_SITE === 'true') return;
+
     let active = true;
 
     refreshCatalog().catch((cause: unknown) => {

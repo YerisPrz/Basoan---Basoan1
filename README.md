@@ -18,3 +18,7 @@ El panel no tiene un botón público. La contraseña y los cambios de inventario
 ## Publicación
 
 El panel requiere un servidor Node.js que mantenga disponibles la API y el directorio de datos. Un hosting estático como GitHub Pages no puede ejecutar el panel ni guardar cambios. En producción, compila con `npm run build`, configura `NODE_ENV=production` y `ADMIN_PASSWORD`, y publica el servidor con almacenamiento persistente para `DATA_DIRECTORY`.
+
+### GitHub Pages
+
+El workflow de GitHub Actions compila y publica `dist` al hacer push a `master`. En **Settings → Pages → Build and deployment**, selecciona **GitHub Actions** como fuente para activar la publicación automática. GitHub Pages muestra el catálogo incluido en el sitio, pero no ofrece la API ni el panel administrativo del servidor.
