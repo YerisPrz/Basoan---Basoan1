@@ -21,4 +21,4 @@ El panel requiere un servidor Node.js que mantenga disponibles la API y el direc
 
 ### GitHub Pages
 
-El workflow de GitHub Actions compila `dist` y lo publica al hacer push a `master`. En **Settings → Pages → Build and deployment**, selecciona **GitHub Actions** como fuente para que GitHub sirva ese resultado compilado. GitHub Pages muestra el catálogo incluido en el sitio, pero no ofrece la API ni el panel administrativo del servidor.
+El workflow de GitHub Actions compila `dist` y lo publica al hacer push a `master`. En **Settings → Pages → Build and deployment**, selecciona **GitHub Actions** como fuente para que GitHub sirva ese resultado compilado. Si cambias la fuente después de una compilación, vuelve a ejecutar **Deploy to GitHub Pages** desde la pestaña Actions. GitHub Pages muestra el catálogo incluido en el sitio, pero no ofrece la API ni el panel administrativo del servidor.
