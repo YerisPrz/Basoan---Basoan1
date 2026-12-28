@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <linearGradient id="paper" x1="120" y1="70" x2="1050" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fdfcf0"/>
+      <stop offset="1" stop-color="#e7e2cf"/>
+    </linearGradient>
+    <linearGradient id="cap" x1="398" y1="280" x2="742" y2="474" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a4843d"/>
+      <stop offset="1" stop-color="#70562e"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#paper)" d="M0 0h1200v800H0z"/>
+  <path stroke="#1a1a1a" stroke-opacity=".12" stroke-width="2" d="M90 90h1020v620H90z"/>
+  <path fill="#8c6d2d" fill-opacity=".12" d="M0 660c150-95 270-75 410 0s300 65 430-5 245-82 360-10v155H0z"/>
+  <g stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round" stroke-width="8">
+    <path fill="#f7f2df" d="M535 414h146l35 205c4 24-14 45-38 45H538c-24 0-42-21-38-45z"/>
+    <path fill="url(#cap)" d="M335 414c16-129 111-219 272-219s256 90 272 219c-89 46-182 69-272 69s-183-23-272-69Z"/>
+    <path stroke="#f7f2df" stroke-opacity=".75" d="M385 414c73 36 147 54 222 54s149-18 222-54"/>
+    <path fill="#f7f2df" d="M208 551h93l22 136c3 18-11 34-29 34h-79c-18 0-32-16-29-34z"/>
+    <path fill="#8c6d2d" d="M105 552c12-78 68-133 149-133s137 55 149 133c-49 28-99 42-149 42s-100-14-149-42Z"/>
+    <path stroke="#f7f2df" stroke-opacity=".75" d="M139 552c38 19 76 29 115 29s77-10 115-29"/>
+    <path fill="#f7f2df" d="M853 568h82l20 119c3 18-10 34-28 34h-66c-18 0-31-16-28-34z"/>
+    <path fill="#a4843d" d="M761 568c11-70 61-120 133-120s122 50 133 120c-44 25-88 38-133 38s-89-13-133-38Z"/>
+    <path stroke="#f7f2df" stroke-opacity=".75" d="M792 568c34 17 68 26 102 26s68-9 102-26"/>
+  </g>
+  <g fill="#1a1a1a" fill-opacity=".65">
+    <circle cx="481" cy="324" r="8"/><circle cx="704" cy="355" r="7"/><circle cx="560" cy="269" r="6"/>
+  </g>
+  <text x="600" y="755" fill="#1a1a1a" fill-opacity=".6" font-family="Georgia,serif" font-size="22" letter-spacing="8" text-anchor="middle">BASOAN · SETAS SILVESTRES</text>
+</svg>
