@@ -59,7 +59,7 @@ export function BrandHeader({ view, onChangeView }: BrandHeaderProps) {
 
       <nav
         aria-label="Navegación principal"
-        className="sticky top-2 z-50 mx-auto w-full max-w-[22rem] rounded-2xl border border-ink-900/10 bg-paper-50/95 p-1.5 shadow-[0_8px_24px_rgba(26,26,26,0.10)] backdrop-blur-xl sm:w-fit sm:max-w-full sm:rounded-full sm:px-4 sm:py-2"
+        className="primary-navigation sticky top-2 z-50 mx-auto w-full max-w-[22rem] rounded-2xl border border-ink-900/10 bg-paper-50/95 p-1.5 shadow-[0_8px_24px_rgba(26,26,26,0.10)] backdrop-blur-xl sm:w-fit sm:max-w-full sm:rounded-full sm:px-4 sm:py-2"
       >
         <button
           type="button"

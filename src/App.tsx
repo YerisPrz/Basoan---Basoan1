@@ -68,7 +68,7 @@ export default function App() {
         animate={{ opacity: 1, y: 0 }}
         className="site-shell relative z-10 mx-auto w-full max-w-7xl p-1.5 sm:p-2"
       >
-        <div className="site-content space-y-4 p-2.5 sm:space-y-5 sm:p-5 md:space-y-7 md:p-7 lg:p-9">
+        <div className="site-content space-y-3 p-2.5 sm:space-y-5 sm:p-5 md:space-y-7 md:p-7 lg:p-9">
           <BrandHeader
             view={view}
             onChangeView={(nextView) => {
