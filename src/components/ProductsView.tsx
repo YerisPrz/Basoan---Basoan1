@@ -104,7 +104,7 @@ export function ProductsView({ onContact }: ProductsViewProps) {
       exit={{ opacity: 0 }}
       className="min-w-0 space-y-5 sm:space-y-7"
     >
-      <header className="border-y-4 border-double border-ink-900 py-5 text-center sm:py-7">
+      <header className="product-masthead border-y-4 border-double border-ink-900 py-5 text-center sm:py-7">
         <p className="text-[10px] font-black uppercase tracking-[0.25em] text-gold-700">Selección Basoan</p>
         <h2 className="mt-1 font-display text-[clamp(2rem,9vw,3rem)] uppercase leading-tight sm:text-5xl">Nuestros productos</h2>
         <p className="mx-auto mt-2 max-w-2xl px-3 text-sm text-ink-700">

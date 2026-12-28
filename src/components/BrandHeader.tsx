@@ -37,7 +37,7 @@ export function BrandHeader({ view, onChangeView }: BrandHeaderProps) {
         </div>
       </header>
 
-      <section className="newspaper-masthead py-4 text-center sm:py-7">
+      <section className={`newspaper-masthead py-4 text-center sm:py-7 ${view === 'home' ? '' : 'newspaper-masthead-compact'}`}>
         <p className="brand-kicker mb-3 border-y border-ink-900/20 py-2 text-[8px] font-black uppercase tracking-[0.1em] text-ink-800 sm:text-[10px] sm:tracking-[0.25em]">
           Basoan Micológica <span className="px-1 text-gold-600">•</span>
           Especial de temporada <span className="px-1 text-gold-600">•</span>
@@ -52,7 +52,7 @@ export function BrandHeader({ view, onChangeView }: BrandHeaderProps) {
         >
           Solo hongos silvestres
         </motion.h1>
-        <p className="mx-auto mt-2 max-w-xl px-2 font-display text-sm italic leading-relaxed text-gold-600 sm:mt-3 sm:text-xl">
+        <p className="brand-tagline mx-auto mt-2 max-w-xl px-2 font-display text-sm italic leading-relaxed text-gold-600 sm:mt-3 sm:text-xl">
           El sabor del bosque, seleccionado en origen.
         </p>
       </section>
