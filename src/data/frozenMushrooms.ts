@@ -46,7 +46,7 @@ export const frozenMushrooms: FrozenMushroom[] = [
     commonName: 'Congelados · Boletus',
     description: 'Una presentación con protagonismo.',
     use: 'Boletus enteros a la plancha · Boletus enteros braseados · Al horno como guarnición de carnes. Consulta calidades, tamaños y disponibilidad.',
-    image: '',
+    image: '/Basoan---Basoan1/boletus-entero.png',
     status: 'pending'
   },
   {
