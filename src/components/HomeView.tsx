@@ -14,10 +14,10 @@ export function HomeView({ onChangeView }: HomeViewProps) {
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
-      className="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:gap-8"
+      className="grid min-w-0 grid-cols-1 gap-5 md:grid-cols-2 md:gap-4 lg:grid-cols-12 lg:gap-8"
     >
-      <div className="space-y-5 lg:col-span-5">
-        <article className="premium-card relative space-y-4 bg-white/80 p-5 sm:p-7">
+      <div className="min-w-0 space-y-5 lg:col-span-5">
+        <article className="premium-card relative space-y-4 bg-white/80 p-4 sm:p-7">
           <span className="absolute right-3 top-3 text-[9px] font-bold opacity-25">REF:BSN-026</span>
           <div className="flex items-center gap-3 text-ink-900">
             <span className="h-7 w-1.5 bg-gold-600" />
@@ -53,7 +53,7 @@ export function HomeView({ onChangeView }: HomeViewProps) {
         </article>
       </div>
 
-      <div className="space-y-5 lg:col-span-7">
+      <div className="min-w-0 space-y-5 lg:col-span-7">
         <button
           type="button"
           onClick={() => onChangeView('producto')}

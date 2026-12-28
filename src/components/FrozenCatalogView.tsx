@@ -59,7 +59,7 @@ export function FrozenCatalogView({ isAdmin, onAdminLogout, onContact }: FrozenC
       initial={{ opacity: 0, y: 12 }}
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0 }}
-      className="space-y-5 sm:space-y-7"
+      className="min-w-0 space-y-5 sm:space-y-7"
     >
       <header className="relative isolate overflow-hidden rounded-xl border border-ink-900/20 bg-ink-900 px-4 py-8 text-center text-white shadow-[0_14px_36px_rgba(26,26,26,0.18)] sm:px-8 sm:py-12">
         <div className="absolute inset-0 -z-10">
@@ -71,8 +71,8 @@ export function FrozenCatalogView({ isAdmin, onAdminLogout, onContact }: FrozenC
           />
         </div>
         <div className="absolute inset-0 -z-10 bg-black/65" />
-        <p className="text-[10px] font-black uppercase tracking-[0.25em] text-amber-200">Selección especial · Edición Basoan</p>
-        <h2 className="mt-2 font-display text-4xl uppercase leading-none sm:text-5xl md:text-6xl">Congelados</h2>
+        <p className="text-[9px] font-black uppercase tracking-[0.16em] text-amber-200 sm:text-[10px] sm:tracking-[0.25em]">Selección especial · Edición Basoan</p>
+        <h2 className="mt-2 font-display text-[clamp(2.5rem,12vw,3.75rem)] uppercase leading-none sm:text-5xl md:text-6xl">Congelados</h2>
         <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-white/90 sm:text-base">
           Setas seleccionadas y presentaciones profesionales para tu cocina durante todo el año.
         </p>

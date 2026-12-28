@@ -102,11 +102,11 @@ export function ProductsView({ onContact }: ProductsViewProps) {
       initial={{ opacity: 0, y: 12 }}
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0 }}
-      className="space-y-5 sm:space-y-7"
+      className="min-w-0 space-y-5 sm:space-y-7"
     >
       <header className="border-y-4 border-double border-ink-900 py-5 text-center sm:py-7">
         <p className="text-[10px] font-black uppercase tracking-[0.25em] text-gold-700">Selección Basoan</p>
-        <h2 className="mt-1 font-display text-4xl uppercase sm:text-5xl">Nuestros productos</h2>
+        <h2 className="mt-1 font-display text-[clamp(2rem,9vw,3rem)] uppercase leading-tight sm:text-5xl">Nuestros productos</h2>
         <p className="mx-auto mt-2 max-w-2xl px-3 text-sm text-ink-700">
           Explora las categorías y consulta las opciones para tu cocina.
         </p>
@@ -126,7 +126,7 @@ export function ProductsView({ onContact }: ProductsViewProps) {
             aria-selected={selectedCategory === category.id}
             aria-controls={`panel-${category.id}`}
             onClick={() => setSelectedCategory(category.id)}
-            className={`min-h-12 rounded-lg border px-3 py-2 text-xs font-black uppercase tracking-wider transition-colors sm:text-sm ${
+            className={`min-h-12 rounded-lg border px-2 py-2 text-[10px] font-black uppercase tracking-wide transition-colors sm:px-3 sm:text-sm sm:tracking-wider ${
               selectedCategory === category.id
                 ? 'border-ink-900 bg-ink-900 text-paper-50 shadow-[3px_3px_0px_rgba(164,132,61,0.65)]'
                 : 'border-ink-900/15 bg-white text-ink-800 hover:border-gold-600 hover:text-gold-700'

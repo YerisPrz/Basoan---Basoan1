@@ -60,7 +60,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen px-2 py-3 sm:px-4 sm:py-5">
+    <div className="site-frame min-h-screen px-2 py-3 sm:px-4 sm:py-5">
       <div className="fixed inset-0 pointer-events-none opacity-[0.025] mix-blend-multiply bg-[url('https://grainy-gradients.vercel.app/noise.svg')]" />
 
       <motion.div
@@ -68,7 +68,7 @@ export default function App() {
         animate={{ opacity: 1, y: 0 }}
         className="site-shell relative z-10 mx-auto w-full max-w-7xl p-1.5 sm:p-2"
       >
-        <div className="space-y-4 p-3 sm:space-y-5 sm:p-5 md:space-y-7 md:p-7 lg:p-9">
+        <div className="site-content space-y-4 p-2.5 sm:space-y-5 sm:p-5 md:space-y-7 md:p-7 lg:p-9">
           <BrandHeader
             view={view}
             onChangeView={(nextView) => {
@@ -77,7 +77,7 @@ export default function App() {
             }}
           />
 
-          <main className="min-h-0 py-1 sm:py-2">
+          <main className="min-h-0 min-w-0 py-1 sm:py-2">
             <AnimatePresence mode="wait">
               {view === 'home' && <HomeView key="home" onChangeView={setView} />}
               {view === 'producto' && <ProductsView key="producto" onContact={openContact} />}

@@ -40,9 +40,9 @@ export function ContactView({ initialMessage = '' }: ContactViewProps) {
       initial={{ opacity: 0, y: 12 }}
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0 }}
-      className="mx-auto max-w-5xl space-y-6"
+      className="mx-auto min-w-0 max-w-5xl space-y-5 sm:space-y-6"
     >
-      <div className="premium-card space-y-6 bg-white p-5 sm:p-8 md:p-10">
+      <div className="premium-card space-y-5 bg-white p-4 sm:space-y-6 sm:p-8 md:p-10">
         <header className="space-y-2 border-b border-ink-900/20 pb-5">
           <h2 className="font-display text-4xl uppercase sm:text-5xl">Contacto</h2>
           <p className="text-xs font-bold uppercase tracking-[0.2em] text-gold-700">
