@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { MapPin, Menu, Snowflake, X } from 'lucide-react';
+import { Menu, Snowflake, X } from 'lucide-react';
 import type { ActiveView } from '../types';
 import { BrandLogo } from './BrandLogo';
 
@@ -31,7 +31,6 @@ export function BrandHeader({ view, onChangeView }: BrandHeaderProps) {
           <BrandLogo />
         </button>
         <div className="brand-header-meta flex flex-wrap items-center justify-center gap-3 text-[9px] font-black uppercase tracking-[0.16em] opacity-50 sm:gap-5">
-          <span className="flex items-center gap-1.5"><MapPin size={12} /> Araba / Euskadi</span>
           <span>Est. 1998</span>
           <span className="bg-ink-900 px-2 py-1 text-[8px] text-white">Live Archive</span>
         </div>
@@ -40,8 +39,7 @@ export function BrandHeader({ view, onChangeView }: BrandHeaderProps) {
       <section className={`newspaper-masthead py-4 text-center sm:py-7 ${view === 'home' ? '' : 'newspaper-masthead-compact'}`}>
         <p className="brand-kicker mb-3 border-y border-ink-900/20 py-2 text-[8px] font-black uppercase tracking-[0.1em] text-ink-800 sm:text-[10px] sm:tracking-[0.25em]">
           Basoan Micológica <span className="px-1 text-gold-600">•</span>
-          Especial de temporada <span className="px-1 text-gold-600">•</span>
-          Araba, Euskadi
+          Especial de temporada
         </p>
         <motion.h1
           key={view}

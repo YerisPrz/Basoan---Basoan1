@@ -27,7 +27,7 @@ export function HomeView({ onChangeView }: HomeViewProps) {
             Estado de temporada: Boletus edulis &amp; Amanita
           </p>
           <p className="text-base leading-relaxed text-ink-800">
-            Nuestra labor comienza cuando el sol aún no ha salido. En los bosques de Araba,
+            Nuestra labor comienza cuando el sol aún no ha salido. En los bosques,
             seleccionamos los tesoros que la tierra ofrece y respetamos su ciclo natural.
           </p>
           <p className="text-sm leading-relaxed text-ink-800">

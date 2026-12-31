@@ -14,7 +14,7 @@ export function SiteFooter() {
           </div>
         </div>
         <p className="max-w-sm text-[9px] uppercase leading-relaxed text-ink-700">
-          Basoan Micológica S.L.U. · NIF B01507284 · Vitoria-Gasteiz, Araba
+          Basoan Micológica S.L.U. · NIF B01507284
         </p>
         <p className="text-[9px] font-bold uppercase text-ink-700">UE NextGeneration</p>
       </footer>
@@ -24,7 +24,7 @@ export function SiteFooter() {
         animate={{ opacity: 0.45 }}
         className="text-center text-[8px] font-black uppercase tracking-[0.35em] text-ink-900"
       >
-        Basoan · Basque Country · 1998
+        Basoan · 1998
       </motion.p>
     </>
   );

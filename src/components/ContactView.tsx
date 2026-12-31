@@ -129,53 +129,33 @@ export function ContactView({ initialMessage = '' }: ContactViewProps) {
         </form>
       </div>
 
-      <div className="grid grid-cols-1 gap-5 lg:grid-cols-12">
-        <div className="space-y-4 lg:col-span-5">
-          <section className="premium-card space-y-5 bg-paper-50 p-5 sm:p-6">
-            <div className="space-y-3">
-              <h3 className="font-outfit text-2xl font-black uppercase">Basoan</h3>
-              <a href="mailto:basoan@basoan.com" className="block break-all border-b border-ink-900/20 pb-2 font-bold text-ink-700 hover:text-gold-700">
-                basoan@basoan.com
-              </a>
-            </div>
+      <div className="space-y-4">
+        <section className="premium-card space-y-5 bg-paper-50 p-5 sm:p-6">
+          <div className="space-y-3">
+            <h3 className="font-outfit text-2xl font-black uppercase">Basoan</h3>
+            <a href="mailto:basoan@basoan.com" className="block break-all border-b border-ink-900/20 pb-2 font-bold text-ink-700 hover:text-gold-700">
+              basoan@basoan.com
+            </a>
+          </div>
 
-            <div className="space-y-3 text-xs font-bold uppercase">
-              <a href="tel:+34945365616" className="flex items-center gap-2"><Phone size={15} className="text-gold-600" /> +34 945 365 616</a>
-              <a href="tel:+34696726981" className="flex items-center gap-2"><Phone size={15} className="text-gold-600" /> +34 696 726 981</a>
-              <a href="https://wa.me/34696726981" target="_blank" rel="noreferrer" className="flex items-center gap-2 font-black text-gold-700 hover:underline">
-                <MessageSquare size={15} /> WhatsApp directo
-              </a>
-            </div>
+          <div className="space-y-3 text-xs font-bold uppercase">
+            <a href="tel:+34945365616" className="flex items-center gap-2"><Phone size={15} className="text-gold-600" /> +34 945 365 616</a>
+            <a href="tel:+34696726981" className="flex items-center gap-2"><Phone size={15} className="text-gold-600" /> +34 696 726 981</a>
+            <a href="https://wa.me/34696726981" target="_blank" rel="noreferrer" className="flex items-center gap-2 font-black text-gold-700 hover:underline">
+              <MessageSquare size={15} /> WhatsApp directo
+            </a>
+          </div>
+        </section>
 
-            <address className="border-t border-ink-900/20 pt-4 text-sm font-bold not-italic leading-relaxed">
-              Parque Empresarial Subillabide<br />
-              C/ Tratado de París 1, pabellón 11<br />
-              01230 Nanclares de la Oca (Álava), España
-            </address>
-          </section>
-
-          <a
-            href="https://www.instagram.com/basoan.co?igsh=Z2F2OXFhd3BlaWhv"
-            target="_blank"
-            rel="noreferrer"
-            className="flex items-center justify-center gap-4 rounded-xl bg-ink-900 p-5 text-paper-50 transition-colors hover:bg-ink-800"
-          >
-            <Instagram size={28} className="text-gold-600" />
-            <span className="text-xl font-black">@basoan.co</span>
-          </a>
-        </div>
-
-        <div className="h-72 overflow-hidden rounded-xl border border-ink-900/15 bg-white p-1.5 sm:h-96 lg:col-span-7 lg:h-auto">
-          <iframe
-            title="Ubicación de Basoan en Álava"
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2925.123!2d-2.812!3d42.815!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDLCsDQ4JzU0LjAiTiAywrA0OCc0My4yIlc!5e0!3m2!1ses!2ses!4v1715011000000!5m2!1ses!2ses"
-            className="h-full w-full rounded-lg"
-            style={{ border: 0 }}
-            allowFullScreen
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-          />
-        </div>
+        <a
+          href="https://www.instagram.com/basoan.co?igsh=Z2F2OXFhd3BlaWhv"
+          target="_blank"
+          rel="noreferrer"
+          className="flex items-center justify-center gap-4 rounded-xl bg-ink-900 p-5 text-paper-50 transition-colors hover:bg-ink-800"
+        >
+          <Instagram size={28} className="text-gold-600" />
+          <span className="text-xl font-black">@basoan.co</span>
+        </a>
       </div>
     </motion.section>
   );
